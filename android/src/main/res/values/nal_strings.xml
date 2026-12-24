@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nal_ad">Ad</string>
+    <string name="nal_rating">Rating</string>
+    <string name="nal_price">Price</string>
+    <string name="nal_store">Store</string>
+    <string name="nal_icon_description">App icon</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Defaults. An app can change them for every ad by declaring a colour with the same name, or per ad with NativeAdStyle in Dart. -->
+<resources>
+    <color name="nal_background">#FFFFFF</color>
+    <color name="nal_border">#DFE3E8</color>
+    <color name="nal_title">#111827</color>
+    <color name="nal_body">#4B5563</color>
+    <color name="nal_rating">#B45309</color>
+    <color name="nal_media">#EEF0F2</color>
+    <color name="nal_badge">#FBBF24</color>
+    <color name="nal_badge_text">#111827</color>
+    <color name="nal_cta">#C1F842</color>
+    <color name="nal_cta_text">#111827</color>
+</resources>

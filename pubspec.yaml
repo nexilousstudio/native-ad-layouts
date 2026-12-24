@@ -1,0 +1,25 @@
+name: native_ad_layouts
+description: "15 AdMob native ad layouts for Android (small, medium, large, full screen and tile), ready to use in any Flutter app."
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ^3.8.0
+  flutter: ">=3.32.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_mobile_ads: ^9.1.0
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.nativeads.native_ad_layouts
+        pluginClass: NativeAdLayoutsPlugin

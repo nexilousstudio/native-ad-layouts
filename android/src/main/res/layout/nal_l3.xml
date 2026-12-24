@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- L3: Large, like a store page: icon, name, rating, price and store in the middle. -->
+<com.google.android.gms.ads.nativead.NativeAdView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:id="@+id/nal_card"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center_horizontal"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:paddingTop="16dp"
+        android:paddingBottom="12dp"
+        android:orientation="vertical">
+        <ImageView
+            android:id="@+id/nal_icon"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:contentDescription="@string/nal_icon_description"
+            android:scaleType="fitCenter" />
+
+        <TextView
+            android:id="@+id/nal_headline"
+            style="@style/NalTitle"
+            android:layout_marginTop="10dp"
+            android:gravity="center_horizontal"
+            android:textSize="18sp"
+            tools:text="PhotoMax Photo Editor App" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+            <TextView
+                android:id="@+id/nal_badge"
+                style="@style/NalBadge"
+                android:text="@string/nal_ad" />
+
+            <TextView
+                android:id="@+id/nal_advertiser"
+                style="@style/NalMeta"
+                tools:text="PhotoMax Inc." />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/nal_stats"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+            <LinearLayout
+                android:id="@+id/nal_stat_rating"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center_horizontal"
+                android:orientation="vertical">
+                <TextView
+                    android:id="@+id/nal_rating"
+                    style="@style/NalStatValue"
+                    tools:text="★ 4.6" />
+
+                <TextView
+                    android:id="@+id/nal_label_rating"
+                    style="@style/NalStatLabel"
+                    android:text="@string/nal_rating" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/nal_stat_price"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center_horizontal"
+                android:orientation="vertical">
+                <TextView
+                    android:id="@+id/nal_price"
+                    style="@style/NalStatValue"
+                    tools:text="FREE" />
+
+                <TextView
+                    android:id="@+id/nal_label_price"
+                    style="@style/NalStatLabel"
+                    android:text="@string/nal_price" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/nal_stat_store"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center_horizontal"
+                android:orientation="vertical">
+                <TextView
+                    android:id="@+id/nal_store"
+                    style="@style/NalStatValue"
+                    tools:text="Google Play" />
+
+                <TextView
+                    android:id="@+id/nal_label_store"
+                    style="@style/NalStatLabel"
+                    android:text="@string/nal_store" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <FrameLayout
+            android:id="@+id/nal_media_frame"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/nal_media_rounded">
+            <com.google.android.gms.ads.nativead.MediaView
+                android:id="@+id/nal_media"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" />
+        </FrameLayout>
+
+        <Button
+            android:id="@+id/nal_cta"
+            style="@style/NalCta"
+            android:layout_height="50dp"
+            android:layout_marginTop="12dp"
+            android:textSize="16sp"
+            tools:text="Install" />
+    </LinearLayout>
+</com.google.android.gms.ads.nativead.NativeAdView>
